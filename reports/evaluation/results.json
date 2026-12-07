@@ -1,0 +1,1193 @@
+{
+  "universe": {
+    "total_clean_rows": 7581,
+    "max_price_scope": 1000.0,
+    "excluded_tail_rows": 87,
+    "universe_rows": 7494,
+    "min_price_eur": 12.0,
+    "max_price_eur": 1000.0,
+    "distinct_hosts": 2800,
+    "multi_host_rows": 5617,
+    "max_listings_per_host": 196
+  },
+  "protocol": {
+    "outer_cv": "GroupKFold(5) on host_id",
+    "inner_cv": "GroupKFold(3) on host_id",
+    "target_transform": "log1p / safe_expm1 (conditional median)",
+    "seed": 42
+  },
+  "ladder": {
+    "GlobalMedian": {
+      "metrics": {
+        "mae": {
+          "mean": 65.04722044335743,
+          "std": 4.987493649935013
+        },
+        "rmse": {
+          "mean": 110.28017345250689,
+          "std": 7.928456430036435
+        },
+        "mape": {
+          "mean": 50.84805587149469,
+          "std": 2.1232218175684108
+        },
+        "mdape": {
+          "mean": 33.102981155046635,
+          "std": 2.3752443677548922
+        },
+        "r2": {
+          "mean": -0.06062399340351075,
+          "std": 0.03135367056460024
+        },
+        "p90_ae": {
+          "mean": 129.68,
+          "std": 14.355904708516274
+        },
+        "p95_ae": {
+          "mean": 208.82999999999979,
+          "std": 22.55486643720145
+        }
+      },
+      "chosen_params_per_fold": [
+        {},
+        {},
+        {},
+        {},
+        {}
+      ],
+      "modal_params": {}
+    },
+    "GroupMedian": {
+      "metrics": {
+        "mae": {
+          "mean": 60.98207897387756,
+          "std": 5.717049660082059
+        },
+        "rmse": {
+          "mean": 112.93184357162343,
+          "std": 10.23863879437685
+        },
+        "mape": {
+          "mean": 40.85801609232113,
+          "std": 6.719522628301436
+        },
+        "mdape": {
+          "mean": 30.267940004084444,
+          "std": 2.7147167794258955
+        },
+        "r2": {
+          "mean": -0.12684740823921517,
+          "std": 0.24062357601654974
+        },
+        "p90_ae": {
+          "mean": 130.8,
+          "std": 22.078496325610587
+        },
+        "p95_ae": {
+          "mean": 206.41999999999962,
+          "std": 26.39795446620796
+        }
+      },
+      "chosen_params_per_fold": [
+        {},
+        {},
+        {},
+        {},
+        {}
+      ],
+      "modal_params": {}
+    },
+    "KNN_Inherited_Replica": {
+      "metrics": {
+        "mae": {
+          "mean": 52.11044598857709,
+          "std": 1.8934219775156425
+        },
+        "rmse": {
+          "mean": 90.70096636585656,
+          "std": 8.105061325031526
+        },
+        "mape": {
+          "mean": 40.11731982381242,
+          "std": 2.541633483566525
+        },
+        "mdape": {
+          "mean": 26.44971219321247,
+          "std": 0.9915586117936893
+        },
+        "r2": {
+          "mean": 0.27681994650682346,
+          "std": 0.11201649844024165
+        },
+        "p90_ae": {
+          "mean": 106.5426391796506,
+          "std": 3.761300225426559
+        },
+        "p95_ae": {
+          "mean": 156.01625319889595,
+          "std": 13.498385388475205
+        }
+      },
+      "chosen_params_per_fold": [
+        {
+          "n_neighbors": 7,
+          "weights": "distance",
+          "superhost_factor": 2.0
+        },
+        {
+          "n_neighbors": 7,
+          "weights": "distance",
+          "superhost_factor": 2.0
+        },
+        {
+          "n_neighbors": 7,
+          "weights": "distance",
+          "superhost_factor": 2.0
+        },
+        {
+          "n_neighbors": 7,
+          "weights": "distance",
+          "superhost_factor": 2.0
+        },
+        {
+          "n_neighbors": 7,
+          "weights": "distance",
+          "superhost_factor": 2.0
+        }
+      ],
+      "modal_params": {
+        "n_neighbors": 7,
+        "weights": "distance",
+        "superhost_factor": 2.0
+      }
+    },
+    "Ridge_Log": {
+      "metrics": {
+        "mae": {
+          "mean": 43.81883979521969,
+          "std": 3.5059436085915032
+        },
+        "rmse": {
+          "mean": 84.20688495357004,
+          "std": 10.526842866910286
+        },
+        "mape": {
+          "mean": 29.144074130690672,
+          "std": 1.3475502020808676
+        },
+        "mdape": {
+          "mean": 21.65581120985662,
+          "std": 0.9094980490523966
+        },
+        "r2": {
+          "mean": 0.3757128895977293,
+          "std": 0.12573679662851694
+        },
+        "p90_ae": {
+          "mean": 90.00252347989915,
+          "std": 8.173691450071022
+        },
+        "p95_ae": {
+          "mean": 136.3673610028975,
+          "std": 12.29835465496311
+        }
+      },
+      "chosen_params_per_fold": [
+        {
+          "alpha": 1.0
+        },
+        {
+          "alpha": 10.0
+        },
+        {
+          "alpha": 10.0
+        },
+        {
+          "alpha": 1.0
+        },
+        {
+          "alpha": 1.0
+        }
+      ],
+      "modal_params": {
+        "alpha": 1.0
+      }
+    },
+    "KNN_Log_Tuned": {
+      "metrics": {
+        "mae": {
+          "mean": 47.15778290283197,
+          "std": 2.5787726400181556
+        },
+        "rmse": {
+          "mean": 87.44624018312898,
+          "std": 8.74336359834482
+        },
+        "mape": {
+          "mean": 33.08788442577459,
+          "std": 1.250722648050246
+        },
+        "mdape": {
+          "mean": 23.481622019252075,
+          "std": 0.9798127195949743
+        },
+        "r2": {
+          "mean": 0.32831057161232363,
+          "std": 0.10721156584651549
+        },
+        "p90_ae": {
+          "mean": 94.18014995970428,
+          "std": 3.276128778459283
+        },
+        "p95_ae": {
+          "mean": 144.91066996419266,
+          "std": 14.76176769308114
+        }
+      },
+      "chosen_params_per_fold": [
+        {
+          "n_neighbors": 25,
+          "weights": "distance"
+        },
+        {
+          "n_neighbors": 25,
+          "weights": "distance"
+        },
+        {
+          "n_neighbors": 25,
+          "weights": "distance"
+        },
+        {
+          "n_neighbors": 25,
+          "weights": "distance"
+        },
+        {
+          "n_neighbors": 25,
+          "weights": "distance"
+        }
+      ],
+      "modal_params": {
+        "n_neighbors": 25,
+        "weights": "distance"
+      }
+    },
+    "RandomForest_Log": {
+      "metrics": {
+        "mae": {
+          "mean": 43.26956827448835,
+          "std": 4.006756199320772
+        },
+        "rmse": {
+          "mean": 83.5946884414802,
+          "std": 10.866019396701214
+        },
+        "mape": {
+          "mean": 28.89287781907447,
+          "std": 2.2275946988119824
+        },
+        "mdape": {
+          "mean": 20.926814207155207,
+          "std": 1.663350121783668
+        },
+        "r2": {
+          "mean": 0.38395826776962805,
+          "std": 0.12947082766430867
+        },
+        "p90_ae": {
+          "mean": 88.19597536470258,
+          "std": 8.183246505922364
+        },
+        "p95_ae": {
+          "mean": 132.22044557107648,
+          "std": 17.073636940796398
+        }
+      },
+      "chosen_params_per_fold": [
+        {
+          "max_depth": null,
+          "min_samples_leaf": 2
+        },
+        {
+          "max_depth": null,
+          "min_samples_leaf": 5
+        },
+        {
+          "max_depth": null,
+          "min_samples_leaf": 5
+        },
+        {
+          "max_depth": null,
+          "min_samples_leaf": 2
+        },
+        {
+          "max_depth": null,
+          "min_samples_leaf": 5
+        }
+      ],
+      "modal_params": {
+        "max_depth": null,
+        "min_samples_leaf": 5
+      }
+    },
+    "HistGBDT_Log": {
+      "metrics": {
+        "mae": {
+          "mean": 42.69042599333873,
+          "std": 4.0036512168675245
+        },
+        "rmse": {
+          "mean": 82.5957818435744,
+          "std": 9.818166143124284
+        },
+        "mape": {
+          "mean": 28.29948370329556,
+          "std": 2.704929194850272
+        },
+        "mdape": {
+          "mean": 20.63845169095839,
+          "std": 2.3393891172250556
+        },
+        "r2": {
+          "mean": 0.3995814857082966,
+          "std": 0.1135872848399717
+        },
+        "p90_ae": {
+          "mean": 86.97885360401447,
+          "std": 3.97155025056232
+        },
+        "p95_ae": {
+          "mean": 129.35096174132477,
+          "std": 15.567125286966629
+        }
+      },
+      "chosen_params_per_fold": [
+        {
+          "learning_rate": 0.03,
+          "max_leaf_nodes": 31
+        },
+        {
+          "learning_rate": 0.03,
+          "max_leaf_nodes": 31
+        },
+        {
+          "learning_rate": 0.03,
+          "max_leaf_nodes": 31
+        },
+        {
+          "learning_rate": 0.03,
+          "max_leaf_nodes": 31
+        },
+        {
+          "learning_rate": 0.03,
+          "max_leaf_nodes": 31
+        }
+      ],
+      "modal_params": {
+        "learning_rate": 0.03,
+        "max_leaf_nodes": 31
+      }
+    }
+  },
+  "champion_model": "HistGBDT_Log",
+  "champion_fixed_params": {
+    "learning_rate": 0.03,
+    "max_leaf_nodes": 31
+  },
+  "runner_up_model": "RandomForest_Log",
+  "headline_comparison": "HistGBDT_Log achieves the lowest mean MAE (42.69 \u00b1 4.00 EUR) vs. RandomForest_Log (43.27 EUR); gap of 0.58 EUR is smaller than one fold-level std, so the two are not statistically distinguishable on MAE alone.",
+  "experiments": {
+    "spatial_stress": {
+      "protocol": "GroupKFold(5) on neighbourhood_cleansed",
+      "metrics": {
+        "mae": {
+          "mean": 40.38577552690542,
+          "std": 1.4928013593969738
+        },
+        "rmse": {
+          "mean": 81.1197351350818,
+          "std": 5.899212443502543
+        },
+        "mape": {
+          "mean": 26.270435260522923,
+          "std": 1.1239178375897698
+        },
+        "mdape": {
+          "mean": 18.841699564313878,
+          "std": 0.8274186715938063
+        },
+        "r2": {
+          "mean": 0.417771461005248,
+          "std": 0.10888771626858218
+        },
+        "p90_ae": {
+          "mean": 84.46432930354833,
+          "std": 7.275894735598344
+        },
+        "p95_ae": {
+          "mean": 125.20874914995598,
+          "std": 11.245142717831817
+        }
+      }
+    },
+    "E1_shuffled_vs_grouped": {
+      "grouped": {
+        "mae": {
+          "mean": 42.69042599333873,
+          "std": 4.0036512168675245
+        },
+        "rmse": {
+          "mean": 82.5957818435744,
+          "std": 9.818166143124284
+        },
+        "mape": {
+          "mean": 28.29948370329556,
+          "std": 2.704929194850272
+        },
+        "mdape": {
+          "mean": 20.63845169095839,
+          "std": 2.3393891172250556
+        },
+        "r2": {
+          "mean": 0.3995814857082966,
+          "std": 0.1135872848399717
+        },
+        "p90_ae": {
+          "mean": 86.97885360401447,
+          "std": 3.97155025056232
+        },
+        "p95_ae": {
+          "mean": 129.35096174132477,
+          "std": 15.567125286966629
+        }
+      },
+      "shuffled": {
+        "mae": {
+          "mean": 36.80789641539755,
+          "std": 1.2107977036005833
+        },
+        "rmse": {
+          "mean": 76.07767297957454,
+          "std": 5.6157514645776905
+        },
+        "mape": {
+          "mean": 23.927440545139113,
+          "std": 0.5249005843330519
+        },
+        "mdape": {
+          "mean": 16.985315053388064,
+          "std": 0.2966398829623995
+        },
+        "r2": {
+          "mean": 0.4962375524086025,
+          "std": 0.040250599072798335
+        },
+        "p90_ae": {
+          "mean": 72.69774373496617,
+          "std": 2.4869720110499522
+        },
+        "p95_ae": {
+          "mean": 109.19035583278514,
+          "std": 3.1140647373557155
+        }
+      },
+      "delta_mae_shuffled_minus_grouped": -5.8825295779411775,
+      "shared_hosts_per_fold_shuffled": [
+        495,
+        494,
+        479,
+        483,
+        494
+      ]
+    },
+    "E2_demand_outcomes": {
+      "excluded_cols": [
+        "availability_365",
+        "reviews_per_month"
+      ],
+      "metrics": {
+        "mae": {
+          "mean": 41.560697197354706,
+          "std": 3.72442336451445
+        },
+        "rmse": {
+          "mean": 79.77181465444215,
+          "std": 8.459516010459355
+        },
+        "mape": {
+          "mean": 27.726368980889994,
+          "std": 2.5235041711445483
+        },
+        "mdape": {
+          "mean": 19.71449298346075,
+          "std": 2.3020680264888322
+        },
+        "r2": {
+          "mean": 0.4405863343588276,
+          "std": 0.0960358412580385
+        },
+        "p90_ae": {
+          "mean": 86.81630653425074,
+          "std": 7.047281804519489
+        },
+        "p95_ae": {
+          "mean": 126.74579663645616,
+          "std": 13.53909346594212
+        }
+      },
+      "delta_vs_champion": {
+        "mae_delta": {
+          "mean": -1.129728795984026,
+          "std": 0.6514759083623387
+        }
+      },
+      "note": "Reverse causality shortcut \u2014 excluded from production features."
+    },
+    "E3_no_trim": {
+      "rows": 7581,
+      "max_price_eur": 10000.0,
+      "metrics": {
+        "mae": {
+          "mean": 103.26307762454488,
+          "std": 40.0817817891722
+        },
+        "rmse": {
+          "mean": 633.5459249707854,
+          "std": 264.03527104926235
+        },
+        "mape": {
+          "mean": 32.239034787000975,
+          "std": 2.829212250381902
+        },
+        "mdape": {
+          "mean": 21.84219006500474,
+          "std": 1.670730247519646
+        },
+        "r2": {
+          "mean": 0.012721111994279966,
+          "std": 0.020759797297073817
+        },
+        "p90_ae": {
+          "mean": 99.35386305282091,
+          "std": 3.01940370109486
+        },
+        "p95_ae": {
+          "mean": 161.5117786587294,
+          "std": 15.815756508689185
+        }
+      }
+    },
+    "E4_superhost_weight": {
+      "factors": [
+        {
+          "factor": 0.0,
+          "metrics": {
+            "mae": {
+              "mean": 47.766981746039484,
+              "std": 1.9561855846269862
+            },
+            "rmse": {
+              "mean": 88.17421770983503,
+              "std": 8.25258880852525
+            },
+            "mape": {
+              "mean": 33.05910107531713,
+              "std": 1.247335782293936
+            },
+            "mdape": {
+              "mean": 23.853852042358493,
+              "std": 0.9158648437322647
+            },
+            "r2": {
+              "mean": 0.3167615994050843,
+              "std": 0.1063692251517502
+            },
+            "p90_ae": {
+              "mean": 97.23804533767552,
+              "std": 3.5966306345959427
+            },
+            "p95_ae": {
+              "mean": 150.91854118855264,
+              "std": 14.619031259725132
+            }
+          },
+          "same_flag_share_mean_pct": 61.21461227187251,
+          "same_flag_share_std_pct": 2.9693156140274928,
+          "indifferent_baseline_pct": 52.31404631853529
+        },
+        {
+          "factor": 1.0,
+          "metrics": {
+            "mae": {
+              "mean": 48.967730339531,
+              "std": 1.8872216636011279
+            },
+            "rmse": {
+              "mean": 89.15839736006322,
+              "std": 8.177228648072271
+            },
+            "mape": {
+              "mean": 34.16360703675203,
+              "std": 1.3908280925937568
+            },
+            "mdape": {
+              "mean": 24.676571034510992,
+              "std": 0.4846157474623703
+            },
+            "r2": {
+              "mean": 0.30118723391374935,
+              "std": 0.10952550468262465
+            },
+            "p90_ae": {
+              "mean": 99.32619477144488,
+              "std": 3.057586247596797
+            },
+            "p95_ae": {
+              "mean": 152.64051157141878,
+              "std": 13.408082580657858
+            }
+          },
+          "same_flag_share_mean_pct": 92.28157190940568,
+          "same_flag_share_std_pct": 2.93476243794388,
+          "indifferent_baseline_pct": 52.31404631853529
+        },
+        {
+          "factor": 2.0,
+          "metrics": {
+            "mae": {
+              "mean": 49.5138607384241,
+              "std": 1.5710187981643444
+            },
+            "rmse": {
+              "mean": 89.66261659527586,
+              "std": 8.16726482630799
+            },
+            "mape": {
+              "mean": 34.63401575369426,
+              "std": 1.346657999176421
+            },
+            "mdape": {
+              "mean": 24.95598667772295,
+              "std": 0.48198108529152284
+            },
+            "r2": {
+              "mean": 0.29296713747506925,
+              "std": 0.11361328106996442
+            },
+            "p90_ae": {
+              "mean": 99.88226494904072,
+              "std": 2.0202326657770353
+            },
+            "p95_ae": {
+              "mean": 152.55648024602417,
+              "std": 12.74780054967923
+            }
+          },
+          "same_flag_share_mean_pct": 99.49866507737309,
+          "same_flag_share_std_pct": 0.49383488799818015,
+          "indifferent_baseline_pct": 52.31404631853529
+        }
+      ]
+    }
+  },
+  "ablation": {
+    "core_only": {
+      "metrics": {
+        "mae": {
+          "mean": 44.76701055694121,
+          "std": 3.7090709070127335
+        },
+        "rmse": {
+          "mean": 85.4841429101561,
+          "std": 9.682919725127105
+        },
+        "mape": {
+          "mean": 29.543211344822787,
+          "std": 2.618543931366032
+        },
+        "mdape": {
+          "mean": 21.58924108726365,
+          "std": 1.793610477109181
+        },
+        "r2": {
+          "mean": 0.3575123262541571,
+          "std": 0.11373256568820134
+        },
+        "p90_ae": {
+          "mean": 90.70726424232103,
+          "std": 7.695521338309934
+        },
+        "p95_ae": {
+          "mean": 136.1639133740534,
+          "std": 18.13132578522149
+        }
+      },
+      "delta_vs_core": {
+        "mae": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mdape": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      }
+    },
+    "core_plus_ine": {
+      "metrics": {
+        "mae": {
+          "mean": 44.73511674095744,
+          "std": 3.820452258937272
+        },
+        "rmse": {
+          "mean": 85.29913983773314,
+          "std": 10.136538035487872
+        },
+        "mape": {
+          "mean": 29.670051198613113,
+          "std": 2.5907374070606504
+        },
+        "mdape": {
+          "mean": 21.381733935991104,
+          "std": 1.6495080169920782
+        },
+        "r2": {
+          "mean": 0.359830864595495,
+          "std": 0.11956523702123067
+        },
+        "p90_ae": {
+          "mean": 91.05370400994028,
+          "std": 7.083641835869495
+        },
+        "p95_ae": {
+          "mean": 135.32766501689144,
+          "std": 17.517517585089156
+        }
+      },
+      "delta_vs_core": {
+        "mae": {
+          "mean": -0.03189381598376997,
+          "std": 0.1444957633701254
+        },
+        "mdape": {
+          "mean": -0.20750715127254865,
+          "std": 0.5210448520147597
+        }
+      }
+    },
+    "core_plus_reviews": {
+      "metrics": {
+        "mae": {
+          "mean": 42.79070752277866,
+          "std": 3.9985602655080337
+        },
+        "rmse": {
+          "mean": 82.76411462068603,
+          "std": 10.018320521730159
+        },
+        "mape": {
+          "mean": 28.31401381012272,
+          "std": 2.6365039459777395
+        },
+        "mdape": {
+          "mean": 20.730604711472928,
+          "std": 2.0201035311452964
+        },
+        "r2": {
+          "mean": 0.3967768372816994,
+          "std": 0.11720463773555645
+        },
+        "p90_ae": {
+          "mean": 87.27501822044243,
+          "std": 6.195160563571386
+        },
+        "p95_ae": {
+          "mean": 128.6696841770973,
+          "std": 15.971073886621285
+        }
+      },
+      "delta_vs_core": {
+        "mae": {
+          "mean": -1.9763030341625452,
+          "std": 0.5203428757251237
+        },
+        "mdape": {
+          "mean": -0.8586363757907207,
+          "std": 0.5664462999000432
+        }
+      }
+    },
+    "core_plus_reviews_plus_sentiment": {
+      "metrics": {
+        "mae": {
+          "mean": 42.702986817716635,
+          "std": 3.759338886293444
+        },
+        "rmse": {
+          "mean": 82.71942357141795,
+          "std": 10.018295589390096
+        },
+        "mape": {
+          "mean": 28.380314012561012,
+          "std": 2.685792368809716
+        },
+        "mdape": {
+          "mean": 20.409924413055773,
+          "std": 1.9044456015446558
+        },
+        "r2": {
+          "mean": 0.3971111751277777,
+          "std": 0.11867291861048958
+        },
+        "p90_ae": {
+          "mean": 87.5911676980339,
+          "std": 5.136066941714533
+        },
+        "p95_ae": {
+          "mean": 128.89099714992102,
+          "std": 13.937592186776739
+        }
+      },
+      "delta_vs_core": {
+        "mae": {
+          "mean": -2.0640237392245737,
+          "std": 0.6017995563312115
+        },
+        "mdape": {
+          "mean": -1.1793166742078767,
+          "std": 0.4616376542190103
+        }
+      }
+    },
+    "full_model": {
+      "metrics": {
+        "mae": {
+          "mean": 42.69042599333873,
+          "std": 4.0036512168675245
+        },
+        "rmse": {
+          "mean": 82.5957818435744,
+          "std": 9.818166143124284
+        },
+        "mape": {
+          "mean": 28.29948370329556,
+          "std": 2.704929194850272
+        },
+        "mdape": {
+          "mean": 20.63845169095839,
+          "std": 2.3393891172250556
+        },
+        "r2": {
+          "mean": 0.3995814857082966,
+          "std": 0.1135872848399717
+        },
+        "p90_ae": {
+          "mean": 86.97885360401447,
+          "std": 3.97155025056232
+        },
+        "p95_ae": {
+          "mean": 129.35096174132477,
+          "std": 15.567125286966629
+        }
+      },
+      "delta_vs_core": {
+        "mae": {
+          "mean": -2.076584563602482,
+          "std": 0.6064901122937186
+        },
+        "mdape": {
+          "mean": -0.9507893963052609,
+          "std": 0.753743369259547
+        }
+      }
+    }
+  },
+  "segments": {
+    "by_district": [
+      {
+        "segment": "Casco Antiguo",
+        "rows": 5156,
+        "median_price": 136.0,
+        "folds_scored": 5,
+        "label": "fold_mean",
+        "mae_mean": 44.39243787379578,
+        "mae_std": 4.114395744218144,
+        "rmse_mean": 82.8809608652996,
+        "mdape_mean": 19.79705048582006,
+        "mdape_std": 2.902655363318424,
+        "pooled_mae": 44.374700844596994,
+        "pooled_mdape": 19.767641525416657
+      },
+      {
+        "segment": "Triana",
+        "rows": 912,
+        "median_price": 109.0,
+        "folds_scored": 5,
+        "label": "fold_mean",
+        "mae_mean": 44.010877845994344,
+        "mae_std": 16.429064790551845,
+        "rmse_mean": 87.51985046682854,
+        "mdape_mean": 21.85091929397593,
+        "mdape_std": 2.839232586582635,
+        "pooled_mae": 43.085259255736396,
+        "pooled_mdape": 22.100249763487533
+      },
+      {
+        "segment": "Nervi\u00f3n",
+        "rows": 451,
+        "median_price": 116.0,
+        "folds_scored": 5,
+        "label": "fold_mean",
+        "mae_mean": 40.27552369095186,
+        "mae_std": 7.370670266463566,
+        "rmse_mean": 76.85769050118263,
+        "mdape_mean": 19.551314382961483,
+        "mdape_std": 2.125422930500045,
+        "pooled_mae": 40.02465941293267,
+        "pooled_mdape": 19.597185019591922
+      },
+      {
+        "segment": "Macarena",
+        "rows": 227,
+        "median_price": 69.0,
+        "folds_scored": 5,
+        "label": "fold_mean",
+        "mae_mean": 25.306342447446244,
+        "mae_std": 10.483191861755527,
+        "rmse_mean": 49.10190843436958,
+        "mdape_mean": 18.69668111100591,
+        "mdape_std": 4.849335552671143,
+        "pooled_mae": 24.376524863881063,
+        "pooled_mdape": 19.37476848044607
+      },
+      {
+        "segment": "San Pablo - Santa Justa",
+        "rows": 162,
+        "median_price": 90.0,
+        "folds_scored": 5,
+        "label": "fold_mean",
+        "mae_mean": 35.55413432491403,
+        "mae_std": 6.267919580874748,
+        "rmse_mean": 66.26347733988959,
+        "mdape_mean": 24.60450272592955,
+        "mdape_std": 4.102609038323392,
+        "pooled_mae": 36.52882338276186,
+        "pooled_mdape": 23.94546095611018
+      },
+      {
+        "segment": "Los Remedios",
+        "rows": 142,
+        "median_price": 100.0,
+        "folds_scored": 5,
+        "label": "fold_mean",
+        "mae_mean": 41.82907643683996,
+        "mae_std": 8.136680896371043,
+        "rmse_mean": 76.54219410358283,
+        "mdape_mean": 24.25900214400364,
+        "mdape_std": 3.9650832473802216,
+        "pooled_mae": 41.27682194271654,
+        "pooled_mdape": 25.548457693249244
+      },
+      {
+        "segment": "Sur",
+        "rows": 123,
+        "median_price": 88.0,
+        "folds_scored": 5,
+        "label": "fold_mean",
+        "mae_mean": 55.07446041726503,
+        "mae_std": 17.999142784700553,
+        "rmse_mean": 103.70216647891657,
+        "mdape_mean": 24.85973671073625,
+        "mdape_std": 6.591788996501062,
+        "pooled_mae": 52.71290716019832,
+        "pooled_mdape": 25.134240923505065
+      },
+      {
+        "segment": "Palmera - Bellavista",
+        "rows": 107,
+        "median_price": 93.0,
+        "folds_scored": 5,
+        "label": "fold_mean",
+        "mae_mean": 48.524319119574244,
+        "mae_std": 16.476227696335034,
+        "rmse_mean": 86.76723824755604,
+        "mdape_mean": 36.93498390352908,
+        "mdape_std": 14.846198508444637,
+        "pooled_mae": 45.47340066461462,
+        "pooled_mdape": 33.89082880085132
+      },
+      {
+        "segment": "Cerro - Amate",
+        "rows": 88,
+        "median_price": 53.0,
+        "folds_scored": 5,
+        "label": "fold_mean",
+        "mae_mean": 20.70768914184827,
+        "mae_std": 12.592180542672025,
+        "rmse_mean": 26.109167004928246,
+        "mdape_mean": 30.437221949843643,
+        "mdape_std": 10.467622386371692,
+        "pooled_mae": 21.21669803663431,
+        "pooled_mdape": 27.400499569561276
+      },
+      {
+        "segment": "Este - Alcosa - Torreblanca",
+        "rows": 77,
+        "median_price": 86.0,
+        "folds_scored": 4,
+        "label": "fold_mean",
+        "mae_mean": 35.44139072685495,
+        "mae_std": 16.88408934394126,
+        "rmse_mean": 56.94499754116732,
+        "mdape_mean": 27.850753478176646,
+        "mdape_std": 7.5057812181337145,
+        "pooled_mae": 33.03943770911432,
+        "pooled_mdape": 27.406052293520418
+      },
+      {
+        "segment": "Macarena - Norte",
+        "rows": 49,
+        "median_price": 66.0,
+        "folds_scored": 2,
+        "label": "fold_mean",
+        "mae_mean": 13.858377403167466,
+        "mae_std": 0.6670267504547499,
+        "rmse_mean": 22.34766406713561,
+        "mdape_mean": 13.690547174180079,
+        "mdape_std": 4.837262988058654,
+        "pooled_mae": 14.529179796199616,
+        "pooled_mdape": 15.324617242844015
+      }
+    ],
+    "by_room_type": [
+      {
+        "segment": "Entire home/apt",
+        "rows": 6408,
+        "median_price": 131.0,
+        "folds_scored": 5,
+        "label": "fold_mean",
+        "mae_mean": 42.07373055922459,
+        "mae_std": 4.412351541181226,
+        "rmse_mean": 77.11442349508472,
+        "mdape_mean": 19.56338430075397,
+        "mdape_std": 2.33103461752937,
+        "pooled_mae": 42.035614050149306,
+        "pooled_mdape": 19.436237389022796
+      },
+      {
+        "segment": "Private room",
+        "rows": 1051,
+        "median_price": 60.0,
+        "folds_scored": 5,
+        "label": "fold_mean",
+        "mae_mean": 39.58493156481711,
+        "mae_std": 12.174938167993128,
+        "rmse_mean": 78.71383810976111,
+        "mdape_mean": 27.500466446576148,
+        "mdape_std": 2.5578632964467984,
+        "pooled_mae": 41.20276748241979,
+        "pooled_mdape": 27.46911607209902
+      },
+      {
+        "segment": "Shared room",
+        "rows": 19,
+        "median_price": 55.0,
+        "folds_scored": 1,
+        "label": "fold_mean",
+        "mae_mean": 85.27701845077027,
+        "mae_std": 0.0,
+        "rmse_mean": 91.38712303310052,
+        "mdape_mean": 159.0711999328117,
+        "mdape_std": 0.0,
+        "pooled_mae": 295.1659037694167,
+        "pooled_mdape": 111.44140125337935
+      },
+      {
+        "segment": "Hotel room",
+        "rows": 16,
+        "median_price": 232.0,
+        "folds_scored": 0,
+        "label": "pooled",
+        "mae_mean": 103.07415017744935,
+        "mae_std": 0.0,
+        "rmse_mean": 131.93298255734354,
+        "mdape_mean": 34.135672899289915,
+        "mdape_std": 0.0,
+        "pooled_mae": 103.07415017744935,
+        "pooled_mdape": 34.135672899289915
+      }
+    ],
+    "by_price_quintile": [
+      {
+        "segment": "Q2 (82-109 EUR)",
+        "rows": 1535,
+        "median_price": 97.0,
+        "folds_scored": 5,
+        "label": "fold_mean",
+        "mae_mean": 24.251066601356097,
+        "mae_std": 3.356178202999112,
+        "rmse_mean": 33.98416144765445,
+        "mdape_mean": 17.918887240033396,
+        "mdape_std": 2.7572508505938536,
+        "pooled_mae": 24.465380189119045,
+        "pooled_mdape": 17.76135505521441
+      },
+      {
+        "segment": "Q1 (12-82 EUR)",
+        "rows": 1499,
+        "median_price": 60.0,
+        "folds_scored": 5,
+        "label": "fold_mean",
+        "mae_mean": 25.736913356932508,
+        "mae_std": 3.4578021951161144,
+        "rmse_mean": 36.81213627042068,
+        "mdape_mean": 32.47796249997573,
+        "mdape_std": 3.6295108298599787,
+        "pooled_mae": 25.818544822264112,
+        "pooled_mdape": 32.303084124613484
+      },
+      {
+        "segment": "Q3 (109-142 EUR)",
+        "rows": 1498,
+        "median_price": 125.0,
+        "folds_scored": 5,
+        "label": "fold_mean",
+        "mae_mean": 25.00306143958145,
+        "mae_std": 3.6834249732625635,
+        "rmse_mean": 34.11732339782724,
+        "mdape_mean": 15.021700063491869,
+        "mdape_std": 1.7629346537607486,
+        "pooled_mae": 24.824994476105854,
+        "pooled_mdape": 15.235970187627885
+      },
+      {
+        "segment": "Q5 (194-1000 EUR)",
+        "rows": 1493,
+        "median_price": 254.0,
+        "folds_scored": 5,
+        "label": "fold_mean",
+        "mae_mean": 107.86035722282331,
+        "mae_std": 14.475075347425129,
+        "rmse_mean": 170.08071528579148,
+        "mdape_mean": 26.509889853565404,
+        "mdape_std": 2.507632121486339,
+        "pooled_mae": 107.36772381408237,
+        "pooled_mdape": 26.330384469853986
+      },
+      {
+        "segment": "Q4 (142-194 EUR)",
+        "rows": 1469,
+        "median_price": 164.0,
+        "folds_scored": 5,
+        "label": "fold_mean",
+        "mae_mean": 31.23513572231434,
+        "mae_std": 6.0571149158268,
+        "rmse_mean": 40.18201778781712,
+        "mdape_mean": 15.683617175774113,
+        "mdape_std": 4.169479402914143,
+        "pooled_mae": 31.43733926026879,
+        "pooled_mdape": 15.760379827544716
+      }
+    ]
+  },
+  "runtime_seconds": 355.7841903000008
+}
