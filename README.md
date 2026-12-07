@@ -4,7 +4,7 @@ Plataforma de valoración inmobiliaria turística en Sevilla diseñada bajo crit
 
 > **Origen y evolución del proyecto:** Este repositorio parte de un trabajo académico realizado durante la carrera. Tras revisarlo posteriormente con criterio técnico, me propuse auditarlo en profundidad, corregir varios errores estructurales detectados (fuga de datos por anfitrión, cruce incompleto con el INE sustituido por constantes manuales, vecinos KNN desalineados, ausencia de validación y banda fija `±15%` sin calibrar) y reconstruirlo con una arquitectura modular, tests automatizados y foco en validación y riesgo de modelos.
 
-Documentación completa de auditoría: [reports/model_card.md](reports/model_card.md).
+Documentación completa de auditoría: [reports/model_card.md](reports/model_card.md) · **Demo en vivo:** https://airbnb-sevilla-valuation-risk.streamlit.app/
 
 ---
 
