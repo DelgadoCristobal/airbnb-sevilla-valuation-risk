@@ -1,0 +1,614 @@
+{
+  "Aeropuerto Viejo": {
+    "latitude": 37.406594999999996,
+    "longitude": -5.96205,
+    "renta_media_ine": 41011.0,
+    "district": "Macarena - Norte"
+  },
+  "Alfalfa": {
+    "latitude": 37.39093,
+    "longitude": -5.99291,
+    "renta_media_ine": 48087.0,
+    "district": "Casco Antiguo"
+  },
+  "Amate": {
+    "latitude": 37.37981205650189,
+    "longitude": -5.958864999999999,
+    "renta_media_ine": 21459.0,
+    "district": "Cerro - Amate"
+  },
+  "Arenal": {
+    "latitude": 37.3867674,
+    "longitude": -5.99693,
+    "renta_media_ine": 55337.0,
+    "district": "Casco Antiguo"
+  },
+  "Avda. de la Paz": {
+    "latitude": 37.36228,
+    "longitude": -5.9596,
+    "renta_media_ine": 24095.0,
+    "district": "Sur"
+  },
+  "Bami": {
+    "latitude": 37.360645,
+    "longitude": -5.979651149999999,
+    "renta_media_ine": 46629.0,
+    "district": "Palmera - Bellavista"
+  },
+  "Barrio León": {
+    "latitude": 37.37941,
+    "longitude": -6.01248,
+    "renta_media_ine": 42383.0,
+    "district": "Triana"
+  },
+  "Bda. Pino Montano": {
+    "latitude": 37.426231506958004,
+    "longitude": -5.966523845439098,
+    "renta_media_ine": 30170.5,
+    "district": "Macarena - Norte"
+  },
+  "Bda. de Pineda": {
+    "latitude": 37.349716839597896,
+    "longitude": -5.976428006377123,
+    "renta_media_ine": 35009.0,
+    "district": "Palmera - Bellavista"
+  },
+  "Begoña, Santa Catalina": {
+    "latitude": 37.407523850000004,
+    "longitude": -5.976312771573614,
+    "renta_media_ine": 22831.0,
+    "district": "Macarena"
+  },
+  "Bellavista": {
+    "latitude": 37.32231557314535,
+    "longitude": -5.968163437639058,
+    "renta_media_ine": 29563.0,
+    "district": "Palmera - Bellavista"
+  },
+  "Campos de Soria": {
+    "latitude": 37.40474,
+    "longitude": -5.97264,
+    "renta_media_ine": 36599.0,
+    "district": "Macarena"
+  },
+  "Carretera de Carmona, María Auxiliadora, Fontanal": {
+    "latitude": 37.397446960982215,
+    "longitude": -5.97829,
+    "renta_media_ine": 42965.0,
+    "district": "San Pablo - Santa Justa"
+  },
+  "Cisneo Alto, Santa María de Graccia": {
+    "latitude": 37.40264,
+    "longitude": -5.971809099336238,
+    "renta_media_ine": 38032.0,
+    "district": "Macarena"
+  },
+  "Ciudad Jardín": {
+    "latitude": 37.37888,
+    "longitude": -5.9641,
+    "renta_media_ine": 34401.0,
+    "district": "Nervión"
+  },
+  "Colores, Entreparques": {
+    "latitude": 37.3945927,
+    "longitude": -5.913848429918289,
+    "renta_media_ine": 31761.0,
+    "district": "Este - Alcosa - Torreblanca"
+  },
+  "Consolación": {
+    "latitude": 37.41564,
+    "longitude": -5.96754,
+    "renta_media_ine": 32441.0,
+    "district": "Macarena - Norte"
+  },
+  "Cruz Roja, Capuchinos": {
+    "latitude": 37.40054,
+    "longitude": -5.981675,
+    "renta_media_ine": 48494.0,
+    "district": "Macarena"
+  },
+  "Doctor Barraquer, G. Renfe, Policlínico": {
+    "latitude": 37.40403,
+    "longitude": -5.99071,
+    "renta_media_ine": 39638.0,
+    "district": "Macarena"
+  },
+  "El Cano, Los Bermejales": {
+    "latitude": 37.34879614015381,
+    "longitude": -5.978997775725558,
+    "renta_media_ine": 54119.0,
+    "district": "Palmera - Bellavista"
+  },
+  "El Carmen": {
+    "latitude": 37.406729999999996,
+    "longitude": -5.98468029871672,
+    "renta_media_ine": 20867.0,
+    "district": "Macarena"
+  },
+  "El Cerro": {
+    "latitude": 37.37214125,
+    "longitude": -5.957779604494484,
+    "renta_media_ine": 27780.0,
+    "district": "Cerro - Amate"
+  },
+  "El Gordillo": {
+    "latitude": 37.42555,
+    "longitude": -5.96074,
+    "renta_media_ine": 33610.0,
+    "district": "Macarena - Norte"
+  },
+  "El Juncal, Híspalis": {
+    "latitude": 37.3726816,
+    "longitude": -5.96668,
+    "renta_media_ine": 43231.0,
+    "district": "Sur"
+  },
+  "El Plantinar": {
+    "latitude": 37.37572,
+    "longitude": -5.97334,
+    "renta_media_ine": 38720.0,
+    "district": "Sur"
+  },
+  "El Porvenir": {
+    "latitude": 37.37217,
+    "longitude": -5.98289,
+    "renta_media_ine": 64002.0,
+    "district": "Sur"
+  },
+  "El Rocío": {
+    "latitude": 37.40813514420225,
+    "longitude": -5.9828801080584535,
+    "renta_media_ine": 22095.0,
+    "district": "Macarena"
+  },
+  "El Tardón, El Carmen": {
+    "latitude": 37.376780105707454,
+    "longitude": -6.011225,
+    "renta_media_ine": 29144.0,
+    "district": "Triana"
+  },
+  "El Torrejón, El Cerezo": {
+    "latitude": 37.40929,
+    "longitude": -5.983996085622154,
+    "renta_media_ine": 23762.0,
+    "district": "Macarena"
+  },
+  "Encarnación, Regina": {
+    "latitude": 37.39402,
+    "longitude": -5.993839725315747,
+    "renta_media_ine": 45142.0,
+    "district": "Casco Antiguo"
+  },
+  "Felipe II, Los Diez Mandamientos": {
+    "latitude": 37.37106,
+    "longitude": -5.97415,
+    "renta_media_ine": 25858.0,
+    "district": "Sur"
+  },
+  "Feria": {
+    "latitude": 37.3975013,
+    "longitude": -5.9912355,
+    "renta_media_ine": 40332.0,
+    "district": "Casco Antiguo"
+  },
+  "Giralda Sur": {
+    "latitude": 37.3738419,
+    "longitude": -5.976475,
+    "renta_media_ine": 60216.0,
+    "district": "Sur"
+  },
+  "Heliópolis": {
+    "latitude": 37.35402216314018,
+    "longitude": -5.9855599999999995,
+    "renta_media_ine": 83805.0,
+    "district": "Palmera - Bellavista"
+  },
+  "Hermandades, La Carrasca": {
+    "latitude": 37.40951,
+    "longitude": -5.98015,
+    "renta_media_ine": 25236.0,
+    "district": "Macarena"
+  },
+  "Huerta de Santa Teresa": {
+    "latitude": 37.38908763708797,
+    "longitude": -5.97049,
+    "renta_media_ine": 41445.0,
+    "district": "San Pablo - Santa Justa"
+  },
+  "Huerta de la Salud": {
+    "latitude": 37.37609065722832,
+    "longitude": -5.982088291401675,
+    "renta_media_ine": 61113.0,
+    "district": "Sur"
+  },
+  "Huerta del Pilar": {
+    "latitude": 37.38577727931015,
+    "longitude": -5.979037142726329,
+    "renta_media_ine": 60582.0,
+    "district": "Nervión"
+  },
+  "Juan XXIII": {
+    "latitude": 37.375144171589895,
+    "longitude": -5.950953859799977,
+    "renta_media_ine": 26725.0,
+    "district": "Cerro - Amate"
+  },
+  "La Bachillera": {
+    "latitude": 37.42671,
+    "longitude": -5.983655,
+    "renta_media_ine": 27811.0,
+    "district": "Macarena - Norte"
+  },
+  "La Barzola": {
+    "latitude": 37.40624,
+    "longitude": -5.97991,
+    "renta_media_ine": 22306.0,
+    "district": "Macarena"
+  },
+  "La Buhaira": {
+    "latitude": 37.382805000000005,
+    "longitude": -5.973633899999999,
+    "renta_media_ine": 62349.0,
+    "district": "Nervión"
+  },
+  "La Calzada": {
+    "latitude": 37.38816210202755,
+    "longitude": -5.9761,
+    "renta_media_ine": 44389.5,
+    "district": "Nervión"
+  },
+  "La Corza": {
+    "latitude": 37.40301,
+    "longitude": -5.96872,
+    "renta_media_ine": 40965.0,
+    "district": "San Pablo - Santa Justa"
+  },
+  "La Florida": {
+    "latitude": 37.38686903546758,
+    "longitude": -5.984745,
+    "renta_media_ine": 56854.0,
+    "district": "Nervión"
+  },
+  "La Oliva": {
+    "latitude": 37.36393,
+    "longitude": -5.97029,
+    "renta_media_ine": 28976.0,
+    "district": "Sur"
+  },
+  "La Palmilla, Doctor Marañón": {
+    "latitude": 37.40836,
+    "longitude": -5.986885751793313,
+    "renta_media_ine": 23043.0,
+    "district": "Macarena"
+  },
+  "La Paz, Las Golondrinas": {
+    "latitude": 37.4116206,
+    "longitude": -5.9870407999156,
+    "renta_media_ine": 27607.0,
+    "district": "Macarena"
+  },
+  "La Plata": {
+    "latitude": 37.37175842256861,
+    "longitude": -5.9502958,
+    "renta_media_ine": 21300.0,
+    "district": "Cerro - Amate"
+  },
+  "Las Avenidas": {
+    "latitude": 37.41035255,
+    "longitude": -5.985533206977121,
+    "renta_media_ine": 29573.0,
+    "district": "Macarena"
+  },
+  "Las Huertas": {
+    "latitude": 37.398135876063776,
+    "longitude": -5.96706896178063,
+    "renta_media_ine": 36186.0,
+    "district": "San Pablo - Santa Justa"
+  },
+  "Las Letanías": {
+    "latitude": 37.3630825,
+    "longitude": -5.9643506,
+    "renta_media_ine": 21105.0,
+    "district": "Sur"
+  },
+  "León XIII, Los Naranjos": {
+    "latitude": 37.40344,
+    "longitude": -5.983778,
+    "renta_media_ine": 38350.0,
+    "district": "Macarena"
+  },
+  "Los Carteros": {
+    "latitude": 37.4118679475139,
+    "longitude": -5.971527786508179,
+    "renta_media_ine": 29232.0,
+    "district": "Macarena - Norte"
+  },
+  "Los Pajaros": {
+    "latitude": 37.38561,
+    "longitude": -5.957719584655758,
+    "renta_media_ine": 17507.0,
+    "district": "Cerro - Amate"
+  },
+  "Los Príncipes, La Fontanilla": {
+    "latitude": 37.41234079072223,
+    "longitude": -5.9747914894104,
+    "renta_media_ine": 30991.0,
+    "district": "Macarena"
+  },
+  "Los Remedios": {
+    "latitude": 37.37562,
+    "longitude": -5.99895,
+    "renta_media_ine": 57659.0,
+    "district": "Los Remedios"
+  },
+  "Los arcos": {
+    "latitude": 37.40807005,
+    "longitude": -5.96725855,
+    "renta_media_ine": 39412.0,
+    "district": "Macarena - Norte"
+  },
+  "Macarena 3 Huertas, Macarena 5": {
+    "latitude": 37.41041,
+    "longitude": -5.98842,
+    "renta_media_ine": 43677.0,
+    "district": "Macarena"
+  },
+  "Museo": {
+    "latitude": 37.391085000000004,
+    "longitude": -5.99991,
+    "renta_media_ine": 57972.0,
+    "district": "Casco Antiguo"
+  },
+  "Nervión": {
+    "latitude": 37.3833,
+    "longitude": -5.9660109,
+    "renta_media_ine": 45416.0,
+    "district": "Nervión"
+  },
+  "Palacio Congresos, Urbadiez, Entrepuentes, Jardines del Eden": {
+    "latitude": 37.4013855,
+    "longitude": -5.9419634,
+    "renta_media_ine": 54342.0,
+    "district": "Este - Alcosa - Torreblanca"
+  },
+  "Palmete": {
+    "latitude": 37.37758,
+    "longitude": -5.9396386,
+    "renta_media_ine": 31168.0,
+    "district": "Cerro - Amate"
+  },
+  "Parque Alcosa": {
+    "latitude": 37.40842182348403,
+    "longitude": -5.92191,
+    "renta_media_ine": 29099.0,
+    "district": "Este - Alcosa - Torreblanca"
+  },
+  "Pedro Salvador, Las Palmeritas": {
+    "latitude": 37.35447094513472,
+    "longitude": -5.977166343196631,
+    "renta_media_ine": 47032.0,
+    "district": "Palmera - Bellavista"
+  },
+  "Pino Flores": {
+    "latitude": 37.408659562408886,
+    "longitude": -5.972389314804081,
+    "renta_media_ine": 29395.0,
+    "district": "Macarena"
+  },
+  "Pio XII": {
+    "latitude": 37.40625,
+    "longitude": -5.97828,
+    "renta_media_ine": 22897.0,
+    "district": "Macarena"
+  },
+  "Polígono Norte": {
+    "latitude": 37.4131246,
+    "longitude": -5.98,
+    "renta_media_ine": 21816.0,
+    "district": "Macarena"
+  },
+  "Polígono Sur": {
+    "latitude": 37.3637,
+    "longitude": -5.97463,
+    "renta_media_ine": 28479.0,
+    "district": "Sur"
+  },
+  "Prado, Parque María Luisa": {
+    "latitude": 37.375245,
+    "longitude": -5.98493,
+    "renta_media_ine": 77734.0,
+    "district": "Sur"
+  },
+  "Retiro Obrero": {
+    "latitude": 37.403068000000005,
+    "longitude": -5.9795774999999995,
+    "renta_media_ine": 35892.0,
+    "district": "Macarena"
+  },
+  "Rochelambert": {
+    "latitude": 37.37564515,
+    "longitude": -5.95411,
+    "renta_media_ine": 26537.5,
+    "district": "Cerro - Amate"
+  },
+  "San Bartolomé": {
+    "latitude": 37.388525,
+    "longitude": -5.98687,
+    "renta_media_ine": 48826.0,
+    "district": "Casco Antiguo"
+  },
+  "San Bernardo": {
+    "latitude": 37.38333,
+    "longitude": -5.98382,
+    "renta_media_ine": 66034.0,
+    "district": "Nervión"
+  },
+  "San Carlos, Tartessos": {
+    "latitude": 37.39823,
+    "longitude": -5.97159,
+    "renta_media_ine": 41087.0,
+    "district": "San Pablo - Santa Justa"
+  },
+  "San Diego": {
+    "latitude": 37.41163,
+    "longitude": -5.97055,
+    "renta_media_ine": 33255.0,
+    "district": "Macarena - Norte"
+  },
+  "San Gil": {
+    "latitude": 37.40148,
+    "longitude": -5.991935,
+    "renta_media_ine": 36576.0,
+    "district": "Casco Antiguo"
+  },
+  "San Jerónimo": {
+    "latitude": 37.424044423955124,
+    "longitude": -5.983874275313585,
+    "renta_media_ine": 27395.5,
+    "district": "Macarena - Norte"
+  },
+  "San José Obrero": {
+    "latitude": 37.3958806506337,
+    "longitude": -5.97785685,
+    "renta_media_ine": 35415.5,
+    "district": "San Pablo - Santa Justa"
+  },
+  "San Julián": {
+    "latitude": 37.397818136035156,
+    "longitude": -5.986368614244746,
+    "renta_media_ine": 39704.0,
+    "district": "Casco Antiguo"
+  },
+  "San Lorenzo": {
+    "latitude": 37.39861,
+    "longitude": -5.99612,
+    "renta_media_ine": 45707.0,
+    "district": "Casco Antiguo"
+  },
+  "San Matías": {
+    "latitude": 37.4044258,
+    "longitude": -5.966791649999999,
+    "renta_media_ine": 34499.0,
+    "district": "Macarena - Norte"
+  },
+  "San Pablo A y B": {
+    "latitude": 37.39457685,
+    "longitude": -5.967622332865,
+    "renta_media_ine": 25716.0,
+    "district": "San Pablo - Santa Justa"
+  },
+  "San Pablo C": {
+    "latitude": 37.3953,
+    "longitude": -5.96221,
+    "renta_media_ine": 28852.0,
+    "district": "San Pablo - Santa Justa"
+  },
+  "San Pablo D y E": {
+    "latitude": 37.39970297947095,
+    "longitude": -5.958948449999999,
+    "renta_media_ine": 26799.0,
+    "district": "San Pablo - Santa Justa"
+  },
+  "San Vicente": {
+    "latitude": 37.39525933544151,
+    "longitude": -5.999998471758136,
+    "renta_media_ine": 47913.0,
+    "district": "Casco Antiguo"
+  },
+  "Santa Aurelia, Cantábrico, Atlántico, La Romería": {
+    "latitude": 37.38492,
+    "longitude": -5.94279,
+    "renta_media_ine": 34047.0,
+    "district": "Cerro - Amate"
+  },
+  "Santa Catalina": {
+    "latitude": 37.392893,
+    "longitude": -5.98629,
+    "renta_media_ine": 42893.0,
+    "district": "Casco Antiguo"
+  },
+  "Santa Clara": {
+    "latitude": 37.39605,
+    "longitude": -5.95444,
+    "renta_media_ine": 62426.0,
+    "district": "San Pablo - Santa Justa"
+  },
+  "Santa Cruz": {
+    "latitude": 37.386345,
+    "longitude": -5.99194,
+    "renta_media_ine": 71967.0,
+    "district": "Casco Antiguo"
+  },
+  "Santa María de Ordas, San Nicolas": {
+    "latitude": 37.403265000000005,
+    "longitude": -5.973684932451814,
+    "renta_media_ine": 41945.0,
+    "district": "Macarena"
+  },
+  "Sector Sur, La Palmera, Reina Mercedes": {
+    "latitude": 37.3651366,
+    "longitude": -5.98775705,
+    "renta_media_ine": 44649.0,
+    "district": "Palmera - Bellavista"
+  },
+  "Tablada": {
+    "latitude": 37.37028300417148,
+    "longitude": -6.001001289597855,
+    "renta_media_ine": 47412.0,
+    "district": "Los Remedios"
+  },
+  "Tabladilla, La Estrella": {
+    "latitude": 37.36712,
+    "longitude": -5.97811,
+    "renta_media_ine": 90080.0,
+    "district": "Sur"
+  },
+  "Tiro de Línea, Santa Genoveva": {
+    "latitude": 37.368656749133635,
+    "longitude": -5.97661,
+    "renta_media_ine": 46058.0,
+    "district": "Sur"
+  },
+  "Triana Casco Antiguo": {
+    "latitude": 37.38471509993103,
+    "longitude": -6.00415,
+    "renta_media_ine": 42498.0,
+    "district": "Triana"
+  },
+  "Triana Este": {
+    "latitude": 37.379746970655084,
+    "longitude": -6.00315,
+    "renta_media_ine": 46559.0,
+    "district": "Triana"
+  },
+  "Triana Oeste": {
+    "latitude": 37.3871433,
+    "longitude": -6.009536571800709,
+    "renta_media_ine": 39918.0,
+    "district": "Triana"
+  },
+  "Valdezorras": {
+    "latitude": 37.431226086236144,
+    "longitude": -5.921361240231233,
+    "renta_media_ine": 30703.0,
+    "district": "Macarena - Norte"
+  },
+  "Villegas": {
+    "latitude": 37.40951387608572,
+    "longitude": -5.977016128599644,
+    "renta_media_ine": 20403.0,
+    "district": "Macarena"
+  },
+  "an Roque": {
+    "latitude": 37.3908,
+    "longitude": -5.98279,
+    "renta_media_ine": 46799.0,
+    "district": "Nervión"
+  },
+  "no asignado": {
+    "latitude": 37.40869580763685,
+    "longitude": -5.933994770050049,
+    "renta_media_ine": 40682.0,
+    "district": "Este - Alcosa - Torreblanca"
+  }
+}

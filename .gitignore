@@ -223,9 +223,12 @@ data/*.cpg
 data/*.sbn
 data/*.sbx
 
-# Local processed artifacts and trained models
-data/processed/
-models/
+# Local processed artifacts and trained models (keep serving artifacts tracked)
+data/processed/*
+!data/processed/listings_clean.parquet
+!data/processed/barrios_reference.json
+models/*
+!models/tasador.joblib
 
 # OS and R session files
 .DS_Store
